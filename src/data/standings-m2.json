@@ -2,24 +2,24 @@
   {
     "rank": 1,
     "team": "SG Saubach",
-    "matches": 16,
-    "wins": 13,
+    "matches": 17,
+    "wins": 14,
     "draws": 2,
     "defeats": 1,
-    "sun": "13-2-1",
-    "goalDifference": 38,
-    "points": 41
+    "sun": "14-2-1",
+    "goalDifference": 47,
+    "points": 44
   },
   {
     "rank": 2,
     "team": "FC Uchtelfangen",
-    "matches": 16,
-    "wins": 12,
+    "matches": 17,
+    "wins": 13,
     "draws": 1,
     "defeats": 3,
-    "sun": "12-1-3",
-    "goalDifference": 32,
-    "points": 37
+    "sun": "13-1-3",
+    "goalDifference": 33,
+    "points": 40
   },
   {
     "rank": 3,
@@ -100,6 +100,17 @@
   },
   {
     "rank": 10,
+    "team": "FC Blau-Weiß St. Wendel",
+    "matches": 17,
+    "wins": 6,
+    "draws": 3,
+    "defeats": 8,
+    "sun": "6-3-8",
+    "goalDifference": -12,
+    "points": 21
+  },
+  {
+    "rank": 11,
     "team": "VfL Primstal II",
     "matches": 17,
     "wins": 6,
@@ -110,37 +121,26 @@
     "points": 20
   },
   {
-    "rank": 11,
-    "team": "FC Blau-Weiß St. Wendel",
-    "matches": 16,
-    "wins": 6,
-    "draws": 2,
-    "defeats": 8,
-    "sun": "6-2-8",
-    "goalDifference": -12,
-    "points": 20
-  },
-  {
     "rank": 12,
     "team": "SV Baltersweiler",
-    "matches": 16,
+    "matches": 17,
     "wins": 6,
     "draws": 1,
-    "defeats": 9,
-    "sun": "6-1-9",
-    "goalDifference": -9,
+    "defeats": 10,
+    "sun": "6-1-10",
+    "goalDifference": -10,
     "points": 19
   },
   {
     "rank": 13,
     "team": "SV Göttelborn",
-    "matches": 16,
+    "matches": 17,
     "wins": 5,
-    "draws": 3,
+    "draws": 4,
     "defeats": 8,
-    "sun": "5-3-8",
+    "sun": "5-4-8",
     "goalDifference": -12,
-    "points": 18
+    "points": 19
   },
   {
     "rank": 14,
@@ -156,12 +156,12 @@
   {
     "rank": 15,
     "team": "SG Hoof-Osterbrücken",
-    "matches": 16,
+    "matches": 17,
     "wins": 4,
     "draws": 2,
-    "defeats": 10,
-    "sun": "4-2-10",
-    "goalDifference": -13,
+    "defeats": 11,
+    "sun": "4-2-11",
+    "goalDifference": -22,
     "points": 14
   },
   {
